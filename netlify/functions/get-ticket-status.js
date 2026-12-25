@@ -49,6 +49,7 @@ exports.handler = async (event) => {
           photo: row.events?.photo || '',
           typeBillet: row.ticket_tiers?.name || '',
           code: row.code,
+          acheteur: `${row.prenom || ''} ${row.nom || ''}`.trim(),
           quantite: row.quantite
         }]
       : [];
